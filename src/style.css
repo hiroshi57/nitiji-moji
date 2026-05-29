@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap');
+
+/* ===== Nitte デザイントークン ===== */
+:root {
+  --main: #429F9F;
+  --main-hover: #3b8f8f;
+  --main-active: #5eadad;
+  --accent: #EA6F39;
+  --error: #E92E44;
+  --warning: #D44D13;
+
+  --font-black: #333333;
+  --font-white: white;
+  --font-gray-1: rgba(41, 27, 15, 0.8);
+  --font-gray-2: rgba(41, 27, 15, 0.6);
+  --font-gray-3: rgba(41, 27, 15, 0.38);
+
+  --bg-screen: #FAF7F4;
+  --bg-sub-1: #FFFEFD;
+  --bg-sub-16: #F5F1EF;
+  --bg-form: #FAF9F8;
+  --bg-hover-1: #E7E4E2;
+  --bg-emphasis-1: #D1EBEB;
+
+  --border-gray: #EFEBE9;
+  --border-black: #CBC8C5;
+
+  --disabled: #C0C2C5;
+
+  --font-size-12: 12px;
+  --font-size-14: 14px;
+  --font-size-16: 16px;
+  --font-size-18: 18px;
+  --font-size-24: 24px;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+}
+
+/* ===== リセット & ベース ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  font-family: 'Noto Sans JP', 'Meiryo', sans-serif;
+  font-size: 16px;
+  color: var(--font-black);
+  background: var(--bg-screen);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#app {
+  height: 100%;
+}
+
+a {
+  color: var(--main);
+}
+
+button {
+  font-family: inherit;
+}
+
+input,
+textarea {
+  font-family: inherit;
+}
